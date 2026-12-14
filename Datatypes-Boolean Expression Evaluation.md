@@ -16,6 +16,21 @@ To write a Python program that evaluates and prints the results of boolean and a
 
 ## 💻 Program
 Add Code here
+```
+a=0==True
+b=False==False
+c=True+True
+d=False+9
+print(f'a is {a}')
+print(f'b is {b}')
+print(f'c is {c}')
+print(f'd is {d}')
 
+```
 ## Output
+
+<img width="135" height="82" alt="image" src="https://github.com/user-attachments/assets/acdae829-1ba4-4738-8105-f4dbf6b75d58" />
+
 ## Result
+Thus, the Python program to evaluate boolean and arithmetic expressions involving True and False was written and executed successfully, and the output was verified.
+
